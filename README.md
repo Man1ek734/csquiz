@@ -1,15 +1,20 @@
 # CSQUIZ — Guess the Pro
 
-Fanowska gra polegająca na odgadywaniu profesjonalnych zawodników Counter-Strike.
+Fanowska gra o zawodnikach Counter-Strike.
 
-## Uruchomienie
-Otwórz `index.html` w przeglądarce lub opublikuj repozytorium przez GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
+## Gra
+https://man1ek734.github.io/csquiz/
 
-## Tryby
-- Unlimited — nieograniczone rundy, 4 poziomy trudności.
+- Unlimited — nieograniczone rundy, cztery poziomy trudności.
 - Daily — wspólna zagadka dzienna według UTC.
-- Pojedynek — lokalny tryb dla 2 osób.
+- Lokalny — dwie osoby na jednym urządzeniu.
+- 1 VS 1 — prawdziwy pojedynek online. Wybierz nick, utwórz pokój lub dołącz kodem. Obaj otrzymują tego samego zawodnika; pierwszy poprawny strzał wygrywa. Limit: 8 prób i 5 minut. Wyjście z aktywnego meczu oznacza walkower.
 
-Profile, ranking i statystyki zapisują się w localStorage. Baza zawodników jest przykładowym historycznym snapshotem, nie aktualizuje się na żywo. Nie jest to globalny ranking ani multiplayer sieciowy.
+## Baza i bezpieczeństwo
+Supabase przechowuje profile gości, pokoje oraz zweryfikowane wyniki 1 VS 1. Profil jest powiązany z przeglądarką przez losowy token, którego skrót jest w bazie. Nie jest obecnie kontem e-mail ani synchronizowany między urządzeniami. Nie udostępniaj tokenu. Ranking online dotyczy pojedynków towarzyskich; nie posiada pełnego systemu antycheat. Pozostałe tryby nadal korzystają z lokalnego zapisu.
 
-Projekt niezależny od BLAST i Valve.
+Schemat: `supabase/schema.sql`
+Funkcja serwerowa: `supabase/functions/csquiz/index.ts`
+RLS jest aktywne, a bezpośredni dostęp do tabel jest zablokowany dla klientów. Funkcja serwerowa autoryzuje każdą operację prywatnym tokenem i rozstrzyga wynik po stronie serwera. Publiczny klucz w kodzie jest kluczem publishable; klucze uprzywilejowane pozostają na serwerze.
+
+Baza zawodników jest przykładowym historycznym snapshotem, nie aktualizuje się na żywo. Projekt niezależny od BLAST i Valve.
