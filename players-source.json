@@ -1,0 +1,3090 @@
+[
+  {
+    "nick": "0SAMAS",
+    "name": "Osama Orabi",
+    "country": "PS",
+    "team": "JiJieHao",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "1eeR",
+    "name": "Aliaksandr Nahorny",
+    "country": "BY",
+    "team": "PRIVATE",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "7Kick",
+    "name": "Cristian Dragos Radut",
+    "country": "RO",
+    "team": "SemperFi",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "910",
+    "name": "Usukhbayar Banzragch",
+    "country": "MN",
+    "team": "The MongolZ",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "acoR",
+    "name": "Frederik Gyldstrand",
+    "country": "DK",
+    "team": "Sashi",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "adamb",
+    "name": "Adam Ångström",
+    "country": "SE",
+    "team": "Ninjas in Pyjamas",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "adamS",
+    "name": "Adam Marian",
+    "country": "RO",
+    "team": "Sangal",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "afro",
+    "name": "Aurélien Drapier",
+    "country": "FR",
+    "team": "Luminosity",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Ag1l",
+    "name": "André Gil",
+    "country": "PT",
+    "team": "KOI",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Aleksib",
+    "name": "Aleksi Virolainen",
+    "country": "FI",
+    "team": "Natus Vincere",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "alex",
+    "name": "Alejandro Masanet",
+    "country": "ES",
+    "team": "KOI",
+    "age": 30,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "alex666",
+    "name": "Alexey Yarmoshchuk",
+    "country": "UA",
+    "team": "B8",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "aliStair",
+    "name": "Alistair Johnston",
+    "country": "AU",
+    "team": "FlyQuest",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Alkaren",
+    "name": "Alimzhan Bitimbay",
+    "country": "KZ",
+    "team": "HEROIC",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Anlelele",
+    "name": "Anton Huynh",
+    "country": "VN",
+    "team": "Sashi",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "apEX",
+    "name": "Dan Madesclaire",
+    "country": "FR",
+    "team": "Vitality",
+    "age": 33,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "aragornN",
+    "name": "António Barbosa",
+    "country": "PT",
+    "team": "RBLS",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "arrozdoce",
+    "name": "Rafael Wing",
+    "country": "PT",
+    "team": "RBLS",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "arT",
+    "name": "Andrei Piovezan",
+    "country": "BR",
+    "team": "Legacy",
+    "age": 30,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ArtFr0st",
+    "name": "Artem Kharitonov",
+    "country": "RU",
+    "team": "1win",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "avid",
+    "name": "Arvid Åberg",
+    "country": "SE",
+    "team": "Alliance",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "AW",
+    "name": "Andrey Anisimov",
+    "country": "RU",
+    "team": "magic",
+    "age": 20,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Ax1Le",
+    "name": "Sergey Rykhtorov",
+    "country": "RU",
+    "team": "1win",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "AZUWU",
+    "name": "Oscar Bell",
+    "country": "GB",
+    "team": "Luminosity",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "b1st",
+    "name": "Vladimir Krasikov",
+    "country": "RU",
+    "team": "Virtus.pro",
+    "age": 18,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "b1t",
+    "name": "Valeriy Vakhovskiy",
+    "country": "UA",
+    "team": "Natus Vincere",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Banjo",
+    "name": "Matias Kivistö",
+    "country": "FI",
+    "team": "FOKUS",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "beastik",
+    "name": "Sebastian Daňo",
+    "country": "CZ",
+    "team": "SINNERS",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "BELCHONOKK",
+    "name": "Andrey Yasinskiy",
+    "country": "RU",
+    "team": "1win",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Bibu",
+    "name": "Bebu Aadil",
+    "country": "IQ",
+    "team": "JiJieHao",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "biguzera",
+    "name": "Rodrigo Bittencourt",
+    "country": "BR",
+    "team": "paiN",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "blameF",
+    "name": "Benjamin Bremer",
+    "country": "DK",
+    "team": "BIG",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "bLitz",
+    "name": "Garidmagnai Byambasuren",
+    "country": "MN",
+    "team": "The MongolZ",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "bobeksde",
+    "name": "Jonatan Persson",
+    "country": "SE",
+    "team": "Alliance",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "bobz",
+    "name": "Pedro Rocha",
+    "country": "BR",
+    "team": "Bez drużyny",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "bodyy",
+    "name": "Alexandre Pianaro",
+    "country": "FR",
+    "team": "OG",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Boombl4",
+    "name": "Kirill Mikhailov",
+    "country": "RU",
+    "team": "BETBOOM",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "br0",
+    "name": "Alexander Bro",
+    "country": "DK",
+    "team": "Monte",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "brnz4n",
+    "name": "Breno Poletto",
+    "country": "BR",
+    "team": "Bez drużyny",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "broky",
+    "name": "Helvijs Saukants",
+    "country": "LV",
+    "team": "FaZe",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Brollan",
+    "name": "Ludvig Brolin",
+    "country": "SE",
+    "team": "HEROIC",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Burmylov",
+    "name": "Denys Buraga",
+    "country": "UA",
+    "team": "Bez drużyny",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Buzz",
+    "name": "Christian Andersen",
+    "country": "DK",
+    "team": "Bez drużyny",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Bymas",
+    "name": "Aurimas Pipiras",
+    "country": "LT",
+    "team": "Bez drużyny",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "C4LLM3SU3",
+    "name": "Qihao Su",
+    "country": "CN",
+    "team": "Lynn Vision",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "CacaNito",
+    "name": "Aleksandar Kjulukoski",
+    "country": "MK",
+    "team": "JiJieHao",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "cadiaN",
+    "name": "Casper Møller",
+    "country": "DK",
+    "team": "OG",
+    "age": 31,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "cairne",
+    "name": "Artem Mushynskyi",
+    "country": "UA",
+    "team": "fnatic",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "cej0t",
+    "name": "Jan Dyl",
+    "country": "PL",
+    "team": "ASTRAL",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "CeRq",
+    "name": "Tsvetelin Dimitrov",
+    "country": "BG",
+    "team": "Bez drużyny",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "chayJESUS",
+    "name": "Richard Seidy",
+    "country": "BR",
+    "team": "RED Canids",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "chelo",
+    "name": "Marcelo Cespedes",
+    "country": "BR",
+    "team": "Imperial",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ChildKing",
+    "name": "Junhao Peng",
+    "country": "CN",
+    "team": "Avengers",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Chr1zN",
+    "name": "Christoffer Storgaard",
+    "country": "DK",
+    "team": "HEROIC",
+    "age": 20,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "cmtry",
+    "name": "Nikita Samolotov",
+    "country": "UA",
+    "team": "FUT",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "cobrazera",
+    "name": "Anarbileg Uuganbayar",
+    "country": "MN",
+    "team": "The MongolZ",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "coldzera",
+    "name": "Marcelo David",
+    "country": "BR",
+    "team": "Bez drużyny",
+    "age": 32,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "controlez",
+    "name": "Unudelger Baasanjargal",
+    "country": "MN",
+    "team": "The Huns",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "coolio",
+    "name": "András Fercsák",
+    "country": "HU",
+    "team": "FUT",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "cptkurtka023",
+    "name": "Arseniy Derevinskiy",
+    "country": "UA",
+    "team": "Inner Circle",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "CRUC1AL",
+    "name": "Joey Steusel",
+    "country": "NL",
+    "team": "Bez drużyny",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Cxzi",
+    "name": "Danny Strzelczyk",
+    "country": "US",
+    "team": "Wildcard",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "CYPHER",
+    "name": "Cai Watson",
+    "country": "GB",
+    "team": "Monte",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "d1Ledez",
+    "name": "Daniil Kustov",
+    "country": "RU",
+    "team": "BETBOOM",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "DarkMeister",
+    "name": "Dugarsuren Ireedui",
+    "country": "MN",
+    "team": "The Huns",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dav1deuS",
+    "name": "David Tapia Maldonado",
+    "country": "CL",
+    "team": "Fluxo",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dav1g",
+    "name": "David Granado Bermudo",
+    "country": "ES",
+    "team": "KOI",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Dawy",
+    "name": "David Bibik",
+    "country": "UA",
+    "team": "Inner Circle",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "decenty",
+    "name": "Lucas Bacelar",
+    "country": "BR",
+    "team": "Imperial",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "deemO",
+    "name": "Iago Henrique",
+    "country": "BR",
+    "team": "Yawara",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "degster",
+    "name": "Abdul Gasanov",
+    "country": "RU",
+    "team": "Bez drużyny",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dem0n",
+    "name": "Dmytro Myroshnychenko",
+    "country": "UA",
+    "team": "FUT",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Demho",
+    "name": "Patryk Tomaszewski",
+    "country": "PL",
+    "team": "Betclic",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "device",
+    "name": "Nicolai Reedtz",
+    "country": "DK",
+    "team": "100 Thieves",
+    "age": 31,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dex",
+    "name": "Sebastian Samuelsson",
+    "country": "SE",
+    "team": "Johnny Speeds",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dexter",
+    "name": "Christopher Nong",
+    "country": "AU",
+    "team": "Off Chops",
+    "age": 32,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dgt",
+    "name": "Franco Garcia",
+    "country": "UY",
+    "team": "9z",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Djoko",
+    "name": "Thomas Pavoni",
+    "country": "FR",
+    "team": "GenOne",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "doc",
+    "name": "Danilo Barros",
+    "country": "BR",
+    "team": "DENDELE",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "donk",
+    "name": "Danil Kryshkovets",
+    "country": "RU",
+    "team": "Spirit",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "drop",
+    "name": "André Abreu",
+    "country": "BR",
+    "team": "BESTIA",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dukefissura",
+    "name": "Suleımen Orazaly",
+    "country": "KZ",
+    "team": "Rune Eaters",
+    "age": 30,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dumau",
+    "name": "Eduardo Wolkmer",
+    "country": "BR",
+    "team": "Legacy",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dwushka",
+    "name": "Aleksandr Pakhnevich",
+    "country": "RU",
+    "team": "HOTU",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dycha",
+    "name": "Paweł Dycha",
+    "country": "PL",
+    "team": "Toobisie",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "dziugss",
+    "name": "Džiugas Steponavičius",
+    "country": "LT",
+    "team": "FUT",
+    "age": 18,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "eksiver",
+    "name": "Danila Yurkov",
+    "country": "RU",
+    "team": "magic",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "electroNic",
+    "name": "Denis Sharipov",
+    "country": "RU",
+    "team": "BC.Game",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "EliGE",
+    "name": "Jonathan Jablonowski",
+    "country": "US",
+    "team": "Liquid",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "EmiliaQAQ",
+    "name": "Junjie Tang",
+    "country": "CN",
+    "team": "Lynn Vision",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "enkay J",
+    "name": "Niclas Krumhorn",
+    "country": "DE",
+    "team": "FaZe",
+    "age": 37,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "eraa",
+    "name": "Sean Knutsson",
+    "country": "SE",
+    "team": "Alliance",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "esenthial",
+    "name": "Dmytro Tsvir",
+    "country": "UA",
+    "team": "B8",
+    "age": 20,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ewjerkz",
+    "name": "Michel Pinto",
+    "country": "PT",
+    "team": "SAW",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Ex3rcice",
+    "name": "Pierre Bulinge",
+    "country": "FR",
+    "team": "OG",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "exit",
+    "name": "Raphael Lacerda",
+    "country": "BR",
+    "team": "Fluxo",
+    "age": 30,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "F1KU",
+    "name": "Maciej Miklas",
+    "country": "PL",
+    "team": "Metizport",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "FalleN",
+    "name": "Gabriel Toledo",
+    "country": "BR",
+    "team": "FURIA",
+    "age": 35,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "fame",
+    "name": "Petr Bolyshev",
+    "country": "RU",
+    "team": "1win",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "FaNg",
+    "name": "Justin Coakley",
+    "country": "CA",
+    "team": "Without a Roof",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "faveN",
+    "name": "Josef Baumann",
+    "country": "DE",
+    "team": "BIG",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "fEAR",
+    "name": "Rodion Smyk",
+    "country": "UA",
+    "team": "fnatic",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "felps",
+    "name": "João Vasconcellos",
+    "country": "BR",
+    "team": "Bez drużyny",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "FL1T",
+    "name": "Evgenii Lebedev",
+    "country": "RU",
+    "team": "PARIVISION",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "FL4MUS",
+    "name": "Timur Marev",
+    "country": "RU",
+    "team": "GamerLegion",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "flameZ",
+    "name": "Shahar Shushan",
+    "country": "IL",
+    "team": "Vitality",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "flashie",
+    "name": "Viktor Tamás Bea",
+    "country": "HU",
+    "team": "Liquid",
+    "age": 31,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Flierax",
+    "name": "Artem Khioara",
+    "country": "UA",
+    "team": "Inner Circle Academy",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "fr3nd",
+    "name": "Sebastian Kuśmierz",
+    "country": "PL",
+    "team": "PURE",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "frontales",
+    "name": "Kim Argunov",
+    "country": "RU",
+    "team": "HOTU",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "frozen",
+    "name": "David Čerňanský",
+    "country": "SK",
+    "team": "FaZe",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "gafolo",
+    "name": "Victor Andrade",
+    "country": "BR",
+    "team": "DENDELE",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Gizmy",
+    "name": "Jack von Spreckelsen",
+    "country": "GB",
+    "team": "100 Thieves",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "gr1ks",
+    "name": "Gleb Gazin",
+    "country": "BY",
+    "team": "BIG",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Grashog",
+    "name": "Denis Hristov",
+    "country": "BG",
+    "team": "Bez drużyny",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Graviti",
+    "name": "Filip Brankovic",
+    "country": "FR",
+    "team": "Envy",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Grim",
+    "name": "Michael Wince",
+    "country": "US",
+    "team": "NRG",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "hades",
+    "name": "Olek Miskiewicz",
+    "country": "PL",
+    "team": "Toobisie",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "hallzerk",
+    "name": "Håkon Fjærli",
+    "country": "NO",
+    "team": "NRG",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "headtr1ck",
+    "name": "Daniil Valitov",
+    "country": "UA",
+    "team": "Inner Circle",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "HeavyGod",
+    "name": "Nikita Martynenko",
+    "country": "IL",
+    "team": "G2",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "HEN1",
+    "name": "Henrique Teles",
+    "country": "BR",
+    "team": "Gaimin Gladiators",
+    "age": 31,
+    "source": "profile search"
+  },
+  {
+    "nick": "HexT",
+    "name": "Jadan Postma",
+    "country": "CA",
+    "team": "Wildcard",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "hfah",
+    "name": "Oskar Wroński",
+    "country": "PL",
+    "team": "HYPERSPIRIT",
+    "age": 20,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "history",
+    "name": "Allan Lawrenz",
+    "country": "BR",
+    "team": "Bez drużyny",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "HObbit",
+    "name": "Abay Khassenov",
+    "country": "KZ",
+    "team": "PARIVISION",
+    "age": 32,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "HooXi",
+    "name": "Rasmus Nielsen",
+    "country": "DK",
+    "team": "Astralis",
+    "age": 31,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "HUASOPEEK",
+    "name": "Matias Ibañez Hernandez",
+    "country": "CL",
+    "team": "9z",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "huNter-",
+    "name": "Nemanja Kovač",
+    "country": "BA",
+    "team": "G2",
+    "age": 30,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "hyped",
+    "name": "Marcel Köhn",
+    "country": "DE",
+    "team": "Bez drużyny",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "hypex",
+    "name": "Milan Polowiec",
+    "country": "PL",
+    "team": "GamerLegion",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ICY",
+    "name": "Kaisar Faiznurov",
+    "country": "KZ",
+    "team": "6yuBoJlbl",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "iM",
+    "name": "Mihai Ivan",
+    "country": "RO",
+    "team": "Natus Vincere",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "INS",
+    "name": "Joshua Potter",
+    "country": "AU",
+    "team": "FlyQuest",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "insani",
+    "name": "Felipe Yuji",
+    "country": "BR",
+    "team": "MIBR",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "jabbi",
+    "name": "Jakob Nygaard",
+    "country": "DK",
+    "team": "Bez drużyny",
+    "age": 23,
+    "source": "profile search"
+  },
+  {
+    "nick": "jackasmo",
+    "name": "Nikita Skyba",
+    "country": "UA",
+    "team": "fnatic",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "jambo",
+    "name": "Dmytro Semera",
+    "country": "UA",
+    "team": "fnatic",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Jame",
+    "name": "Dzhami Ali",
+    "country": "RU",
+    "team": "PARIVISION",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "JamYoung",
+    "name": "Yi Yang",
+    "country": "CN",
+    "team": "TYLOO",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "JBa",
+    "name": "Josh Barutt",
+    "country": "US",
+    "team": "M80",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "JBOEN",
+    "name": "Jason Boe Nielsen",
+    "country": "DK",
+    "team": "FaZe",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "jcobbb",
+    "name": "Jakub Pietruszewski",
+    "country": "PL",
+    "team": "FaZe",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "JDC",
+    "name": "Jon de Castro",
+    "country": "DE",
+    "team": "BIG",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Jee",
+    "name": "Dongkai Ji",
+    "country": "CN",
+    "team": "TYLOO",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Jeorge",
+    "name": "Jeorge Endicott",
+    "country": "US",
+    "team": "NRG",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Jimpphat",
+    "name": "Jimi Salo",
+    "country": "FI",
+    "team": "Aurora",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "jkaem",
+    "name": "Joakim Myrbostad",
+    "country": "NO",
+    "team": "BC.Game",
+    "age": 32,
+    "source": "profile search"
+  },
+  {
+    "nick": "jks",
+    "name": "Justin Savage",
+    "country": "AU",
+    "team": "FlyQuest",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "jL",
+    "name": "Justinas Lekavicius",
+    "country": "LT",
+    "team": "Bez drużyny",
+    "age": null,
+    "source": "profile search"
+  },
+  {
+    "nick": "Jorko",
+    "name": "Georgi Mitev",
+    "country": "BG",
+    "team": "Liquid",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "jottAAA",
+    "name": "Samet Köklü",
+    "country": "TR",
+    "team": "Eternal Fire",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "JT",
+    "name": "Johnny Theodosiou",
+    "country": "ZA",
+    "team": "Liquid",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "junior",
+    "name": "Paytyn Johnson",
+    "country": "US",
+    "team": "Voca",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "JW",
+    "name": "Jesper Wecksell",
+    "country": "SE",
+    "team": "EYEBALLERS",
+    "age": 31,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "k1to",
+    "name": "Nils Gruhne",
+    "country": "DE",
+    "team": "Nordic Partners",
+    "age": 28,
+    "source": "profile search"
+  },
+  {
+    "nick": "kade0",
+    "name": "Aidos Khairzhan",
+    "country": "KZ",
+    "team": "HOTU",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "KaiR0N-",
+    "name": "Aleksandr Anashkin",
+    "country": "RU",
+    "team": "Nemiga",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "kAlash",
+    "name": "Altair Askarov",
+    "country": "KZ",
+    "team": "BASEMENT BOYS",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "karrigan",
+    "name": "Finn Andersen",
+    "country": "DK",
+    "team": "Falcons",
+    "age": 36,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "kauez",
+    "name": "Kaue Kaschuk",
+    "country": "BR",
+    "team": "BESTIA",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "kaze",
+    "name": "Andrew Khong",
+    "country": "MY",
+    "team": "Rare Atom",
+    "age": 32,
+    "source": "profile search"
+  },
+  {
+    "nick": "kensizor",
+    "name": "Artem Kapran",
+    "country": "UA",
+    "team": "B8",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "khaN",
+    "name": "Beksultan Ospan",
+    "country": "KZ",
+    "team": "Nemiga",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "kisserek",
+    "name": "Kamil Banak",
+    "country": "PL",
+    "team": "SINNERS",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "kl1m",
+    "name": "Klimentii Krivosheev",
+    "country": "RU",
+    "team": "Bez drużyny",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "koala",
+    "name": "João Pfeffer",
+    "country": "BR",
+    "team": "DENDELE",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Krabeni",
+    "name": "Aulon Fazlija",
+    "country": "XK",
+    "team": "FUT",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "kraghen",
+    "name": "Tobias Kragh Jensen",
+    "country": "DK",
+    "team": "9INE",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "kRaSnaL",
+    "name": "Szymon Mrozek",
+    "country": "PL",
+    "team": "Bez drużyny",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "krazy",
+    "name": "Adones Nobre",
+    "country": "PT",
+    "team": "SAW",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Krimbo",
+    "name": "Karim Moussa",
+    "country": "DE",
+    "team": "Ninjas in Pyjamas",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "KRIMZ",
+    "name": "Freddy Johansson",
+    "country": "SE",
+    "team": "EYEBALLERS",
+    "age": 32,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Kristou",
+    "name": "Kristoffer Aamand",
+    "country": "DK",
+    "team": "Bez drużyny",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "KSCERATO",
+    "name": "Kaike Cerato",
+    "country": "BR",
+    "team": "FURIA",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ksloks",
+    "name": "Italo Meinberg",
+    "country": "BR",
+    "team": "Legacy",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Kursy",
+    "name": "Jeremy Gast",
+    "country": "FR",
+    "team": "Envy",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Kvem",
+    "name": "Vladyslav Korol",
+    "country": "UA",
+    "team": "Eternal Fire",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "kyousuke",
+    "name": "Maksim Lukin",
+    "country": "RU",
+    "team": "Falcons",
+    "age": 18,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "kyuubii",
+    "name": "Can Ali",
+    "country": "DE",
+    "team": "INFINITE",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "kyxsan",
+    "name": "Damjan Stoilkovski",
+    "country": "MK",
+    "team": "Aurora",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "L1haNg",
+    "name": "Yihang Li",
+    "country": "CN",
+    "team": "TYLOO",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Lake",
+    "name": "Mason Sanderson",
+    "country": "US",
+    "team": "M80",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "lampada",
+    "name": "Mark Ivanov",
+    "country": "RU",
+    "team": "Bez drużyny",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "latto",
+    "name": "Bruno Rebelatto",
+    "country": "BR",
+    "team": "Legacy",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "lattykk",
+    "name": "Vladislav Vydrin",
+    "country": "RU",
+    "team": "magic",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "lauNX",
+    "name": "Laurențiu Țârlea",
+    "country": "RO",
+    "team": "FUT",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "levi",
+    "name": "Guilherme Gustavo",
+    "country": "BR",
+    "team": "Low Cortisol",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Liazz",
+    "name": "Jay Tregillgas",
+    "country": "AU",
+    "team": "Off Chops",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "LNZ",
+    "name": "Linus Holtäng",
+    "country": "SE",
+    "team": "MIBR",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Lucaozy",
+    "name": "Lucas Neves",
+    "country": "BR",
+    "team": "Fluxo",
+    "age": 25,
+    "source": "profile search"
+  },
+  {
+    "nick": "luchov",
+    "name": "Luciano Herrera",
+    "country": "AR",
+    "team": "9z",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Lucky",
+    "name": "Lucas Chastang",
+    "country": "FR",
+    "team": "Envy",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Luken",
+    "name": "Luca Nadotti",
+    "country": "AR",
+    "team": "Bez drużyny",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "lux",
+    "name": "Lucas Meneghini",
+    "country": "BR",
+    "team": "Luminosity",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "m0NESY",
+    "name": "Ilya Osipov",
+    "country": "RU",
+    "team": "Falcons",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "m1N1",
+    "name": "Hussein Hijazi",
+    "country": "LB",
+    "team": "JiJieHao",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Maden",
+    "name": "Pavle Bošković",
+    "country": "ME",
+    "team": "BIG Academy",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Magisk",
+    "name": "Emil Reif",
+    "country": "DK",
+    "team": "BC.Game",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "magixx",
+    "name": "Boris Vorobiev",
+    "country": "RU",
+    "team": "Spirit",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Magnojez",
+    "name": "Kirill Rodnov",
+    "country": "RU",
+    "team": "BETBOOM",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MaiL09",
+    "name": "Liam Tügel",
+    "country": "SE",
+    "team": "Metizport",
+    "age": 17,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MAJ3R",
+    "name": "Engin Küpeli",
+    "country": "TR",
+    "team": "Aurora",
+    "age": 35,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Maka",
+    "name": "Bryan Canda",
+    "country": "FR",
+    "team": "Envy",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "makazze",
+    "name": "Drin Shaqiri",
+    "country": "XK",
+    "team": "Natus Vincere",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "malbsMd",
+    "name": "Mario Samayoa",
+    "country": "GT",
+    "team": "Liquid",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MartinezSa",
+    "name": "Antonio Martinez",
+    "country": "ES",
+    "team": "HEROIC",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MaSvAl",
+    "name": "Svyatoslav Masko",
+    "country": "BY",
+    "team": "magic",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Matheos",
+    "name": "Mateo Prišlin",
+    "country": "HR",
+    "team": "FOKUS",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "matios",
+    "name": "João Guedes",
+    "country": "BR",
+    "team": "Turma do Pagode",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MATYS",
+    "name": "Matúš Šimko",
+    "country": "SK",
+    "team": "G2",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "max",
+    "name": "Maximiliano Gonzalez",
+    "country": "UY",
+    "team": "9z",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "maxster",
+    "name": "Max Jansson",
+    "country": "SE",
+    "team": "EYEBALLERS",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "maxxkor",
+    "name": "Máximo Cortina",
+    "country": "AR",
+    "team": "DENDELE",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "mazay",
+    "name": "Volodymyr Iorhachov",
+    "country": "UA",
+    "team": "fnatic",
+    "age": 18,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Mercury",
+    "name": "Jingxiang Wang",
+    "country": "CN",
+    "team": "TYLOO",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "meyern",
+    "name": "Ignacio Meyer",
+    "country": "AR",
+    "team": "9z",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "mezii",
+    "name": "William Merriman",
+    "country": "GB",
+    "team": "Vitality",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "mir",
+    "name": "Nikolay Bityukov",
+    "country": "RU",
+    "team": "Virtus.pro",
+    "age": 30,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MisteM",
+    "name": "Gareth Ries",
+    "country": "ZA",
+    "team": "Eternal Fire",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "misutaaa",
+    "name": "Kévin Rabier",
+    "country": "FR",
+    "team": "Envy",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "mizu",
+    "name": "Dmitry Kondratev",
+    "country": "RU",
+    "team": "HOTU",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "mo0N",
+    "name": "Abdurakhim Issa",
+    "country": "KZ",
+    "team": "magic",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MoDo",
+    "name": "Mădălin-Andrei Mirea",
+    "country": "RO",
+    "team": "SINNERS",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "molodoy",
+    "name": "Danil Golubenko",
+    "country": "KZ",
+    "team": "FURIA",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "mopoz",
+    "name": "Alejandro Fernández-Quejo Cano",
+    "country": "ES",
+    "team": "KOI",
+    "age": 30,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Moseyuh",
+    "name": "Qianhao Chen",
+    "country": "CN",
+    "team": "TYLOO",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "MUTiRiS",
+    "name": "Christopher Fernandes",
+    "country": "PT",
+    "team": "SAW",
+    "age": 33,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "myltsi",
+    "name": "Ville Vilkman",
+    "country": "FI",
+    "team": "Bez drużyny",
+    "age": null,
+    "source": "profile search"
+  },
+  {
+    "nick": "mzinho",
+    "name": "Ayush Batbold",
+    "country": "MN",
+    "team": "BC.Game",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "n0rb3r7",
+    "name": "David Danielyan",
+    "country": "RU",
+    "team": "HOTU",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "n0te",
+    "name": "Roman Hamze",
+    "country": "BE",
+    "team": "Ninjas in Pyjamas",
+    "age": null,
+    "source": "profile search"
+  },
+  {
+    "nick": "n1ssim",
+    "name": "Vinicius Pereira",
+    "country": "BR",
+    "team": "Legacy",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "NAF",
+    "name": "Keith Markovic",
+    "country": "CA",
+    "team": "Liquid",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "nafany",
+    "name": "Vladislav Gorshkov",
+    "country": "RU",
+    "team": "1win",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "naitte",
+    "name": "João Maia",
+    "country": "BR",
+    "team": "Turma do Pagode",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nawwk",
+    "name": "Tim Jonasson",
+    "country": "SE",
+    "team": "Johnny Speeds",
+    "age": 29,
+    "source": "profile search"
+  },
+  {
+    "nick": "Neityu",
+    "name": "Ryan Aubry",
+    "country": "FR",
+    "team": "FaZe",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nEMANHA",
+    "name": "Nemanja Đukić",
+    "country": "RS",
+    "team": "Wildcard",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "NertZ",
+    "name": "Guy Iluz",
+    "country": "IL",
+    "team": "G2",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nettik",
+    "name": "Corey Browne",
+    "country": "NZ",
+    "team": "FlyQuest",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nexa",
+    "name": "Nemanja Isaković",
+    "country": "RS",
+    "team": "Raccoons",
+    "age": null,
+    "source": "profile search"
+  },
+  {
+    "nick": "nicks",
+    "name": "Nicollas Polonio",
+    "country": "BR",
+    "team": "Patins da Ferrari",
+    "age": 21,
+    "source": "profile search"
+  },
+  {
+    "nick": "nicoodoz",
+    "name": "Nico Tamjidi",
+    "country": "DK",
+    "team": "Phantom",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nicx",
+    "name": "Nick Lee",
+    "country": "US",
+    "team": "Marsborne",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nifee",
+    "name": "Dmytro Tediashvili",
+    "country": "UA",
+    "team": "Bez drużyny",
+    "age": 22,
+    "source": "profile search"
+  },
+  {
+    "nick": "NiKo",
+    "name": "Nikola Kovač",
+    "country": "BA",
+    "team": "Falcons",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "nilo",
+    "name": "Linus Bergman",
+    "country": "SE",
+    "team": "HEROIC",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nin9",
+    "name": "Yesuntumur Gantulga",
+    "country": "MN",
+    "team": "The MongolZ",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nitr0",
+    "name": "Nick Cannella",
+    "country": "US",
+    "team": "NRG",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Nivera",
+    "name": "Nabil Benrlitom",
+    "country": "BE",
+    "team": "Bez drużyny",
+    "age": 25,
+    "source": "profile search"
+  },
+  {
+    "nick": "nota",
+    "name": "Emil Moskvitin",
+    "country": "RU",
+    "team": "Rune Eaters",
+    "age": 19,
+    "source": "profile search"
+  },
+  {
+    "nick": "noway",
+    "name": "Kaiky Santos",
+    "country": "BR",
+    "team": "Imperial",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "npl",
+    "name": "Andrii Kukharskyi",
+    "country": "UA",
+    "team": "B8",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "nqz",
+    "name": "Lucas Soares",
+    "country": "BR",
+    "team": "MIBR",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "NucleonZ",
+    "name": "Matej Trajkoski",
+    "country": "MK",
+    "team": "Falcons Force",
+    "age": 18,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "nut",
+    "name": "nut Martin Holm Vestergaard",
+    "country": "DK",
+    "team": "OG",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "nyezin",
+    "name": "Marcelo Ramos",
+    "country": "BR",
+    "team": "RUSH",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "onic",
+    "name": "Viktor Babii",
+    "country": "UA",
+    "team": "Inner Circle",
+    "age": 21,
+    "source": "profile search"
+  },
+  {
+    "nick": "oSee",
+    "name": "Josh Ohm",
+    "country": "US",
+    "team": "Without a Roof",
+    "age": 27,
+    "source": "profile search"
+  },
+  {
+    "nick": "WOOD7",
+    "name": "Adriano Cerato",
+    "country": "BR",
+    "team": "Turma do Pagode",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "woxic",
+    "name": "Özgür Eker",
+    "country": "TR",
+    "team": "Aurora",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Xant3r",
+    "name": "Kirill Kononov",
+    "country": "RU",
+    "team": "Nemiga",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "XANTARES",
+    "name": "Ismailcan Dörtkardeş",
+    "country": "TR",
+    "team": "Aurora",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "xelex",
+    "name": "Adrian Vincze",
+    "country": "HU",
+    "team": "MOUZ",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "xertioN",
+    "name": "Dorian Berman",
+    "country": "IL",
+    "team": "MOUZ",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "xfl0ud",
+    "name": "Yasin Koç",
+    "country": "TR",
+    "team": "FUT",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "xiELO",
+    "name": "Vladislav Lysov",
+    "country": "RU",
+    "team": "PARIVISION",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "xKacpersky",
+    "name": "Kacper Gabara",
+    "country": "PL",
+    "team": "Ninjas in Pyjamas",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "YEKINDAR",
+    "name": "Mareks Gaļinskis",
+    "country": "LV",
+    "team": "FURIA",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "youka",
+    "name": "Anatoliy Aprosimov",
+    "country": "RU",
+    "team": "ex-RUSTEC",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "yuurih",
+    "name": "Yuri Santos",
+    "country": "BR",
+    "team": "FURIA",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "yxngstxr",
+    "name": "Simon Boije",
+    "country": "SE",
+    "team": "Luminosity",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "z4KR",
+    "name": "Sike Zhang",
+    "country": "CN",
+    "team": "Lynn Vision",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Zero",
+    "name": "Su Jingshen",
+    "country": "CN",
+    "team": "TYLOO",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "zeRRoFIX",
+    "name": "Eduard Petrovskyi",
+    "country": "UA",
+    "team": "Inner Circle",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "zhokiNg",
+    "name": "WeiJie Zhong",
+    "country": "CN",
+    "team": "TYLOO",
+    "age": 33,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "zont1x",
+    "name": "Myroslav Plakhotia",
+    "country": "UA",
+    "team": "Spirit",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "zorte",
+    "name": "Aleksandr Zagodyrenko",
+    "country": "RU",
+    "team": "BETBOOM",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ztr",
+    "name": "Erik Gustafsson",
+    "country": "SE",
+    "team": "GamerLegion",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "zweih",
+    "name": "Ivan Gogin",
+    "country": "RU",
+    "team": "PARIVISION",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ZywOo",
+    "name": "Mathieu Herbaut",
+    "country": "FR",
+    "team": "Vitality",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "oxygeN",
+    "name": "Blagoi Dimitrov",
+    "country": "BG",
+    "team": "Bez drużyny",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "pancc",
+    "name": "Fillipe Martins",
+    "country": "BR",
+    "team": "BARCA",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Peeping",
+    "name": "Jaxon Cornwell",
+    "country": "US",
+    "team": "Overtake Sector",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Perfecto",
+    "name": "Ilya Zalutskiy",
+    "country": "RU",
+    "team": "Bez drużyny",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "phzy",
+    "name": "Love Smidebrant",
+    "country": "SE",
+    "team": "Astralis",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "piriajr",
+    "name": "Guilherme Barbosa",
+    "country": "BR",
+    "team": "paiN",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "podi",
+    "name": "Paavo Heiskanen",
+    "country": "FI",
+    "team": "FOKUS",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "poiii",
+    "name": "Alex Nyholm Sundgren",
+    "country": "SE",
+    "team": "100 Thieves",
+    "age": 20,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "PR",
+    "name": "Oldřich Nový",
+    "country": "CZ",
+    "team": "MOUZ",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "pr1metapz",
+    "name": "Luca Voigt",
+    "country": "DE",
+    "team": "OG",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Prism",
+    "name": "Wojciech Zięba",
+    "country": "PL",
+    "team": "Betclic",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "prosus",
+    "name": "David Hesse",
+    "country": "DE",
+    "team": "BIG Academy",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Qikert",
+    "name": "Aleksei Golubev",
+    "country": "KZ",
+    "team": "Spirit Academy",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "r1nkle",
+    "name": "Artem Moroz",
+    "country": "UA",
+    "team": "G2",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "raalz",
+    "name": "Rasmus Steensborg",
+    "country": "DK",
+    "team": "9INE",
+    "age": 31,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "rain",
+    "name": "Håvard Nygaard",
+    "country": "NO",
+    "team": "100 Thieves",
+    "age": 32,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Rainwaker",
+    "name": "Aleks Petrov",
+    "country": "BG",
+    "team": "Luminosity",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "rdnzao",
+    "name": "Daniel Monteiro",
+    "country": "BR",
+    "team": "DENDELE",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "reck",
+    "name": "Ethan Serrano",
+    "country": "US",
+    "team": "Wildcard",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "regali",
+    "name": "Iulian Harjău",
+    "country": "RO",
+    "team": "Eternal Fire",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "REZ",
+    "name": "Fredrik Sterner",
+    "country": "SE",
+    "team": "GamerLegion",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "rigoN",
+    "name": "Rigon Gashi",
+    "country": "CH",
+    "team": "Bez drużyny",
+    "age": 27,
+    "source": "profile search"
+  },
+  {
+    "nick": "rikz",
+    "name": "Henrique Waku",
+    "country": "BR",
+    "team": "paiN",
+    "age": 35,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "riskyb0b",
+    "name": "Maksim Churikov",
+    "country": "RU",
+    "team": "Bez drużyny",
+    "age": 24,
+    "source": "profile search"
+  },
+  {
+    "nick": "Ro1f",
+    "name": "Kalle Johansson",
+    "country": "SE",
+    "team": "EYEBALLERS",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "robo",
+    "name": "Nikita Dushin",
+    "country": "RU",
+    "team": "Nemiga",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "roman",
+    "name": "Roman Redihin",
+    "country": "BY",
+    "team": "Bez drużyny",
+    "age": 37,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ropz",
+    "name": "Robin Kool",
+    "country": "EE",
+    "team": "Vitality",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "ryu",
+    "name": "Gytis Glušauskas",
+    "country": "LT",
+    "team": "Astralis",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "s1mple",
+    "name": "Oleksandr Kostyliev",
+    "country": "UA",
+    "team": "BC.Game",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "s1n",
+    "name": "Elias Stein",
+    "country": "DE",
+    "team": "M80",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "S1ren",
+    "name": "Pavel Ogloblin",
+    "country": "RU",
+    "team": "BETBOOM",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "s1zzi",
+    "name": "Danylo Vinnyk",
+    "country": "UA",
+    "team": "B8",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "saadzin",
+    "name": "Guilherme Pacheco",
+    "country": "BR",
+    "team": "Imperial",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "saffee",
+    "name": "Rafael Costa",
+    "country": "BR",
+    "team": "paiN",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "sausol",
+    "name": "Pere Solsona Saumell",
+    "country": "ES",
+    "team": "KOI",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "sAw",
+    "name": "Eetu Saha",
+    "country": "FI",
+    "team": "G2",
+    "age": 34,
+    "source": "profile search"
+  },
+  {
+    "nick": "Scr0b",
+    "name": "Rasmus Poulsen",
+    "country": "DK",
+    "team": "HYPERSPIRIT",
+    "age": 22,
+    "source": "profile search"
+  },
+  {
+    "nick": "sdy",
+    "name": "Viktor Orudzhev",
+    "country": "UA",
+    "team": "Monte",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "segukawa",
+    "name": "Mykhailo-Nazarii Bybel",
+    "country": "UA",
+    "team": "B8 Academy",
+    "age": 16,
+    "source": "profile search"
+  },
+  {
+    "nick": "Senzu",
+    "name": "Azbayar Munkhbold",
+    "country": "MN",
+    "team": "BC.Game",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "sFade8",
+    "name": "Vitaliy Marushka",
+    "country": "UA",
+    "team": "magic",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "sh1ro",
+    "name": "Dmitry Sokolov",
+    "country": "RU",
+    "team": "Spirit",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "shalfey",
+    "name": "Aleksandr Marenov",
+    "country": "RU",
+    "team": "GamerLegion",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "SHiPZ",
+    "name": "Georgi Grigorov",
+    "country": "BG",
+    "team": "Acend",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "SHOCK",
+    "name": "Max Kvapil",
+    "country": "CZ",
+    "team": "SINNERS",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Shr",
+    "name": "José Gil",
+    "country": "PT",
+    "team": "RBLS",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "sinnopsyy",
+    "name": "Dionis Budeci",
+    "country": "XK",
+    "team": "JiJieHao",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "sirah",
+    "name": "William Kjærsgaard",
+    "country": "DK",
+    "team": "100 Thieves",
+    "age": 20,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "siuhy",
+    "name": "Kamil Szkaradek",
+    "country": "PL",
+    "team": "Astralis",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "sjuush",
+    "name": "Rasmus Beck",
+    "country": "DK",
+    "team": "Ninjas in Pyjamas",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "skullz",
+    "name": "Felipe Medeiros",
+    "country": "BR",
+    "team": "Imperial",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "sl3nd",
+    "name": "Henrich Hevesi",
+    "country": "HU",
+    "team": "INFINITE",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "slaxejezzz",
+    "name": "Vyacheslav Vinokurov",
+    "country": "RU",
+    "team": "PARIVISION",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "slaxz-",
+    "name": "Fritz Dietrich",
+    "country": "DE",
+    "team": "M80",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Snax",
+    "name": "Janusz Pogorzelski",
+    "country": "PL",
+    "team": "GamerLegion",
+    "age": 33,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "snow",
+    "name": "João Vinicius",
+    "country": "BR",
+    "team": "paiN",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "somebody",
+    "name": "HaoWen Xu",
+    "country": "CN",
+    "team": "Bez drużyny",
+    "age": 31,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Sonic",
+    "name": "Aran Groesbeek",
+    "country": "ZA",
+    "team": "NRG",
+    "age": 28,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "soulfly",
+    "name": "Caner Kesici",
+    "country": "TR",
+    "team": "Eternal Fire",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "sowalio",
+    "name": "Maksim Beketov",
+    "country": "RU",
+    "team": "PRIVATE",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "SPELLAN",
+    "name": "Teodor Nikolov",
+    "country": "BG",
+    "team": "Acend",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Spinx",
+    "name": "Lotan Giladi",
+    "country": "IL",
+    "team": "MOUZ",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "spooke",
+    "name": "Olle Grundström",
+    "country": "SE",
+    "team": "OG",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Staehr",
+    "name": "Victor Staehr",
+    "country": "DK",
+    "team": "Astralis",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "stanislaw",
+    "name": "Peter Jarguz",
+    "country": "CA",
+    "team": "Metizport",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Starry",
+    "name": "Lizhi Ye",
+    "country": "CN",
+    "team": "Lynn Vision",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "stavn",
+    "name": "Martin Lund",
+    "country": "DK",
+    "team": "Ninjas in Pyjamas",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Stewie2K",
+    "name": "Jake Yip",
+    "country": "US",
+    "team": "Without a Roof",
+    "age": 28,
+    "source": "profile search"
+  },
+  {
+    "nick": "story",
+    "name": "João Vieira",
+    "country": "PT",
+    "team": "SAW",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "stressarN",
+    "name": "Jordan Manevski",
+    "country": "MK",
+    "team": "SINNERS",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Summer",
+    "name": "YuLun Cai",
+    "country": "CN",
+    "team": "Rare Atom",
+    "age": null,
+    "source": "profile search"
+  },
+  {
+    "nick": "SunPayus",
+    "name": "Álvaro García",
+    "country": "ES",
+    "team": "FUT",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "susp",
+    "name": "Tim Ångström",
+    "country": "SE",
+    "team": "HEROIC",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "Swisher",
+    "name": "Michael Schmid",
+    "country": "US",
+    "team": "M80",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "syph0",
+    "name": "Daniel Ageyev",
+    "country": "KZ",
+    "team": "Nemiga",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "tabseN",
+    "name": "Johannes Wodarz",
+    "country": "DE",
+    "team": "BIG",
+    "age": null,
+    "source": "HLTV ranking 2026-12-07"
+  },
+  {
+    "nick": "tAk",
+    "name": "Vilius Keserauskas",
+    "country": "LT",
+    "team": "BRUTE",
+    "age": 21,
+    "source": "profile search"
+  },
+  {
+    "nick": "Tauson",
+    "name": "Sebastian Tauson Lindelof",
+    "country": "DK",
+    "team": "GamerLegion",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Techno",
+    "name": "Sodbayar Munkhbold",
+    "country": "MN",
+    "team": "The MongolZ",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "tenzy",
+    "name": "Nikita Kochenyuk",
+    "country": "RU",
+    "team": "magic",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "TeSeS",
+    "name": "René Madsen",
+    "country": "DK",
+    "team": "Falcons",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "tikuak",
+    "name": "Zolbayar Chimedtseren",
+    "country": "MN",
+    "team": "Chinggis Warriors",
+    "age": 17,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "TMB",
+    "name": "Thomas Bundsbæk",
+    "country": "DK",
+    "team": "Phantom",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "tN1R",
+    "name": "Andrey Tatarinovich",
+    "country": "BY",
+    "team": "Spirit",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "tO0RO",
+    "name": "Vadim Arkov",
+    "country": "RU",
+    "team": "Virtus.pro",
+    "age": 19,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "tomaszin",
+    "name": "Tomas Corna",
+    "country": "AR",
+    "team": "MIBR",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Topa",
+    "name": "Oleksii Topchiienko",
+    "country": "UA",
+    "team": "Bez drużyny",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "torzsi",
+    "name": "Ádám Torzsás",
+    "country": "HU",
+    "team": "MOUZ",
+    "age": 24,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "TRAVIS",
+    "name": "Aleksandr Timkiv",
+    "country": "RU",
+    "team": "Bez drużyny",
+    "age": 29,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "try",
+    "name": "Santino Rigal",
+    "country": "AR",
+    "team": "Legacy",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "twist",
+    "name": "Simon Eliasson",
+    "country": "SE",
+    "team": "Alliance",
+    "age": 32,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Twistzz",
+    "name": "Russel Van Dulken",
+    "country": "CA",
+    "team": "FaZe",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "ultimate",
+    "name": "Roland Tomkowiak",
+    "country": "PL",
+    "team": "Bez drużyny",
+    "age": 23,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "upE",
+    "name": "Markus Johansson",
+    "country": "SE",
+    "team": "Alliance",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "venomzera",
+    "name": "Carlos Eduardo",
+    "country": "BR",
+    "team": "MIBR",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Vexite",
+    "name": "Declan Portelli",
+    "country": "AU",
+    "team": "FlyQuest",
+    "age": 22,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "VINI",
+    "name": "Vinicius Figueiredo",
+    "country": "BR",
+    "team": "Imperial",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "VLDN",
+    "name": "Vladan Radević",
+    "country": "RS",
+    "team": "Hype Tech",
+    "age": 26,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "volt",
+    "name": "Sebastian Maloș",
+    "country": "RO",
+    "team": "INFINITE",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "vsm",
+    "name": "Vinicius Moreira",
+    "country": "BR",
+    "team": "paiN",
+    "age": 27,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "w0nderful",
+    "name": "Ihor Zhdanov",
+    "country": "UA",
+    "team": "Natus Vincere",
+    "age": 21,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Westmelon",
+    "name": "Zhe Niu",
+    "country": "CN",
+    "team": "Lynn Vision",
+    "age": 25,
+    "source": "HLTV profile"
+  },
+  {
+    "nick": "Wicadia",
+    "name": "Ali Haydar Yalçın",
+    "country": "TR",
+    "team": "Aurora",
+    "age": 21,
+    "source": "HLTV profile"
+  }
+]
